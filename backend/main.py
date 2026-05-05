@@ -5,11 +5,12 @@ from pydantic import BaseModel
 from typing import List, Optional, Dict, Any
 from dotenv import load_dotenv
 
+load_dotenv()
+
 from core.question_generator import generate_questions
 from core.interviewer_agent import get_next_response
 from core.evaluator import generate_evaluation
 
-load_dotenv()
 
 app = FastAPI(title="Technical Interview Agent API")
 
